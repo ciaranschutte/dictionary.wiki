@@ -5,3 +5,5 @@
 Nice to have: 
 - [ ] remove Emotion css runtime dependency
   - [ ] remove dependency on UIKit which has dependency on UIkit
+- [ ] move filtering functionality out of Filter component
+- [ ] make all components headless, providing default components
