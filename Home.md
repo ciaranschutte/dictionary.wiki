@@ -1,4 +1,2 @@
 - [ ] remove docs + docusaurus
-- [ ] remove Emotion css runtime dependency
-  - [ ] remove dependency on UIKit which has dependency on UIkit
 - [ ] move to Vite
